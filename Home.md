@@ -9,11 +9,9 @@
 > Versión: 1.0.0  
 > Proyect:    Hack-Assembler Lua-Löve      Package: /               Entry-Point: main.lua  
 > 
-![logo_mini](https://github.com/user-attachments/assets/783500d0-d0b7-494a-a5e8-967ca5ede91d)
-
 > ----------------------------------------------------------------------------------------------------  
 
-# <img class="ico logo" src="./favicon.png" title="logo" /> Hack-Assembler API v1.0 <span class="small">by [GuerraTron-24][authorEmail]</span>
+# <img class="ico logo" src="favicon.png" title="logo" /> Hack-Assembler API v1.0 <span class="small">by [GuerraTron-24][authorEmail]</span>
 
 ## ⚙️ INFO:
 Ensamblador en **lenguage máquina HACK-ASM**, tanto de forma *mnemónica* (simbólica) como *binaria*, es un Ensamblador de archivos **.asm** de tipo **HACK** con una interfaz <abbr title="Read-Eval-Print-Loop">mini-REPL</abbr>.

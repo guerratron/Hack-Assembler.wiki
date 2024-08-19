@@ -11,7 +11,5 @@
 > 
 > ----------------------------------------------------------------------------------------------------  
 
-# ![favicon.png](https://github.com/user-attachments/assets/783500d0-d0b7-494a-a5e8-967ca5ede91d) Hack-Assembler API v1.0 <span class="small">by [GuerraTron-24][authorEmail]</span>
-
 <p class="alert green">Esta versión se ha basado en otra anterior orientada a navegadores web codificada en javascript "HackAssembler.js v1.0.1".</p>
 

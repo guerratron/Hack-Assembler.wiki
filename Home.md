@@ -11,104 +11,9 @@
 > 
 > ----------------------------------------------------------------------------------------------------  
 
-<h3 id="TOC">🏠︎ TOC 🖇️ (Tabla de contenidos)</h3>
- 
-- [⚙️ Información](#info)
-- [📋 Antecedentes](#antecedentes)
-- [⌨️ Caracteristicas](#caracteristicas)
-- [🔧 Comandos](#comandos)
-- [📌 Fuentes](#fuentes)
-- [🎁 Agradecimientos](#agradecimientos)
-
-<p class="entities" style="display:none;">📋 🔧 ⌨️ ⌨ 🖮  ⚙️ 🚀 📌 ✒️ 🎁  ⎃ ⌂ ☗ 🏠︎ 🏚️ 🏠 ♥ ❤ ❤️ 💖 ★ ⍟ ✨ ⭐ ⭕ 
-〽️ ♯ ☑️ ✔️ ✓ ✗ ✖️ ❌ ❗ ❕ ❓ ❔ ⍰ ⯑ 🛈 ⚠ ⚠️ ⚿ ⛔︎ ⛔ 💣 🎈 🔡 🔣
-‖ ” „ ƒ ∀ ⌬ ∅ ♖ ♜ 🏆︎ 🏆 🎰 🎮 🎖 🎖️ 🏅
-🜉 ⌁ ⭍ 🗲 🗱 ⚡ ⍾ ⏚ ⏛ ⏦ 〰 ♒︎ ☁  ➕ ➖
-⌛︎ ⏳︎ ∵ ⛬ 🝆 ⋙ ⭆ ⟹ ⇨ ⊳ ⌲ ➤ ⬀ 🔝 ∭ ↺ ⮔ 🔄 ∾ ∞ ⋈ ♾ ⊕ ⊚ ⌾ 🞇 ⬤ ⏺ ⚫︎ 🞑 🅢 🆂 Ⓢ 🅂 ╬ ⋮ Ξ π ω Ω ⅏ 🀰 🙼 🙾 
-⛿ ⚐ ⚑ ⛳︎ 🏳️ 🏴 🏷️ ⚒ 🛠 ⚒️ ⚙ ⛯ ⛓ ⛓️ 🔗 ⛶ ⯐ ✉ ✉️ 📧 🌍︎ 🌍 ✎ ❒ 𝄝 𝄜 🎵 ☺ ☻ ☹ 👤 👦 💥 💤
-🜲 🌡 🎚 🎚️ 📷︎ 📷 👁 👁️ 👀 📤︎ 📥︎ 🔓︎ 🔒 🔑 🕨 🕪 🔇 🔈 🔊 🕭 🔔 🔕 🕮 📖 🖋 🖈 📌 📎 📏 🖑 🖫 💾 🗎 📄 🗀 🗁 🗑 🗓 📆 📅 
-📟 🗗 🗠 📈 📊 🗩 💬 📦 💯 🔋 🔎</p>
-<style>
-    blockquote{
-        text-align: center;
-    }
-    .info{
-        background:lightBlue;
-        color: #333333;
-    }
-    .alert{
-        border-radius: 6px;
-        font-size: 0.6em;
-        color: blue;
-        background: navajoWhite;
-        padding: 10px;
-    }
-    .green{
-        color: navy;
-        background: lightGreen;
-    }
-    .preview{
-        width: 100%;
-        cursor: pointer;
-    }
-    .mini-preview{
-        width: 25%;
-        cursor: pointer;
-    }
-    .bg-SERVICER{
-        border-radius: 10px;
-        padding: 5px;
-        margin: 5px;
-        color: lightBlue;
-        background: navy;
-    }
-    .bg-SERVICER>ul>li>i, .bg-FREEDER>ul>li>i{
-        background-color: lemonchiffon;
-        color: red;
-        padding: 0 4px;
-        margin-right: 5px;
-        line-height: 1.3em;
-    }
-    .bg-FREEDER{
-        border-radius: 10px;
-        padding: 5px;
-        margin: 5px;
-        color: lime;
-        background: darkgreen;
-    }
-    .float-left{
-        float: left;
-    }
-    .clearfix{
-        clear: both;
-    }
-    .small{
-        font-size: x-small;
-        color: gray;
-    }
-    .big{
-        font-size: x-large;
-        color: gray;
-    }
-    .bigger{
-        font-size: larger;
-        color: gray;
-    }
-    h1{
-        text-align:center;
-    }
-    h2>span{
-        float:left;
-    }
-    .logo{
-        width: 10%;
-    }
-</style>
-
 # <img class="ico logo" src="./favicon.png" title="logo" /> Hack-Assembler API v1.0 <span class="small">by [GuerraTron-24][authorEmail]</span>
 
-## INFO:
- ⚙️  
+## ⚙️ INFO:
 Ensamblador en **lenguage máquina HACK-ASM**, tanto de forma *mnemónica* (simbólica) como *binaria*, es un Ensamblador de archivos **.asm** de tipo **HACK** con una interfaz <abbr title="Read-Eval-Print-Loop">mini-REPL</abbr>.
 
 Esta app convierte código **HACK-ASM** a binario **HACK-BIN** (con formato de *texto plano*) para poder reproducirse en la máquina virtual **"Hack Computer"**.
@@ -129,8 +34,7 @@ Pero es INCREÍBLEMENTE RÁPIDA en el análisis de archivos medianamente grandes
 Por eso, <b>Hay que tener precaución</b> al utilizarlo en dispositivos con muy pocos recursos.</p>
 
 
-## ANTECEDENTES:
- 📋  
+## 📋  ANTECEDENTES:
  HackAssembler: Este es el resultado del completí­simo curso [NAND2Tetris] donde terminas construyendo, de forma ideal, un *PC* partiendo de los elementos más básicos como son las puertas lógicas **Nand** hasta elementos más complicados como estructuras de registros y memorias, ALU, .. hasta llegar a un **<abbr title="Virtual Computer">mini-VC</abbr>** con todo el *hardware* simulado mediante *software*.
 
 Precí­samente este ensamblador es la práctica del tema *'6. Assembler'* donde instan a construir tu propio ensamblador para lenguage máquina *ASM-HACK-BIN* escrito en un lenguage de tu elección.
@@ -138,8 +42,7 @@ En este caso he elegido el lenguage **LUA** (utilizando el *framework* **LÖVE**
 
 <p class="alert green">Esta versión se ha basado en otra anterior orientada a navegadores web codificada en javascript "HackAssembler.js v1.0.1".</p>
 
-## CARACTERISTICAS
-⌨️  
+## ⌨️  CARACTERISTICAS
 Dos modos de funcionamiento con UI o sin ella, apariencia **REPL**, análisis **rapidísimo** del código *"asm"*, generación instantánea del código **Hack** y respaldo de otros archivos de utilidad en la carpeta del usuario del S.O.  
 
 La parte más original de la APP, a mi parecer, es precísamente lo que no es "ensamblador", quiero decir la forma de llegar al ensamblador a través de una pantalla tipo **consola** o **terminal** ⌨️  donde se permiten introducir comandos como **asm** para la ejecución de este ensamblador, u otros como *help, dir, cmd, ver, exec, help, ..* .
@@ -150,8 +53,7 @@ Así que tenemos una app tipo **REPL**, con temática **retro-futurista**, con a
 
  P.D: La APP sólo se ha podido probar en una máquina potente moderna (i7-64bits, 12Gb RAM, 2 Tb HDD) nada *retro-futurista*, y consume entre 2 y 30 Mb de memoria (dependiendo del tiempo de uso y la cantidad de comandos ejecutados).
 
-## COMANDOS:
- 🔧  
+## 🔧   COMANDOS:
 (BÁSICOS)  
 
     - asm. Pantalla para el Ensamblador donde comprobamos visualmente el código ASM-HACK y podemos realizar comparación con otros archivos Hack.
@@ -163,13 +65,11 @@ Así que tenemos una app tipo **REPL**, con temática **retro-futurista**, con a
 ![Console Preview](./preview_lua.png "console preview")
 ![ASM Preview](./preview_lua_asm.png "asm preview")
 
-## FUENTES:
- 📌  
+## 📌   FUENTES:
 https://www.nand2tetris.org/course
 
 
-## AGRADECIMIENTOS
- 🎁  
+## 🎁   AGRADECIMIENTOS
 ... Muchas gracias a todos, en especial: a [SheePolution](https://www.sheepolution.com/learn/book/contents) por su estupendo tutorial en *LÖVE* y en general a todo el mundo altruista que genera código y lo dispone open-source.  
 
 ... y sobre todo al mundo **terminal-cyberpunk** por la estética **retro-futurista** acuñada.  

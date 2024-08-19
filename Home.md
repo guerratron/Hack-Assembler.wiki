@@ -1,4 +1,4 @@
-# <i style="display:none;">TOP</i>  
+
 > -----------------------------------------------------------------------------------------------------  
 >   [![HackAssembler logo](promo/img/logo.png "Página Github HackAssembler")](http://guerratron.github.io/HackAssembler "Página HackAssembler")  
 > '**HackAssembler**' (Lua LÖVE Program) - Ensamblador de archivos ".asm" de tipo "HACK". Siguiendo un curso en https://www.nand2tetris.org/course.  
@@ -80,7 +80,6 @@ https://www.nand2tetris.org/course
 ---
 ⌨️ con ❤️ por [Juan José Guerra][GuerraTron-Github] 😊
 
-[<b style="font-size:xx-large; margin-left:50%;">🔝</b>](#top)
 
 <!-- REFERENCIAS -->
 [authorEmail]: mailto:dinertron@gmail.com  
